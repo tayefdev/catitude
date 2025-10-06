@@ -1,0 +1,4 @@
+project_id = "mikvohsjpfzecjrsjhwm"
+
+[functions.get-cloudinary-config]
+verify_jwt = false

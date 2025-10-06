@@ -1,0 +1,239 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Dark sophisticated theme */
+    --background: 220 13% 8%;
+    --foreground: 220 8% 95%;
+
+    --card: 220 13% 12%;
+    --card-foreground: 220 8% 95%;
+
+    --popover: 220 13% 10%;
+    --popover-foreground: 220 8% 95%;
+
+    --primary: 267 57% 50%;
+    --primary-foreground: 220 8% 95%;
+
+    --secondary: 220 13% 18%;
+    --secondary-foreground: 220 8% 85%;
+
+    --muted: 220 13% 15%;
+    --muted-foreground: 220 8% 65%;
+
+    --accent: 220 13% 20%;
+    --accent-foreground: 220 8% 90%;
+
+    --destructive: 0 84% 50%;
+    --destructive-foreground: 220 8% 95%;
+
+    --border: 220 13% 22%;
+    --input: 220 13% 18%;
+    --ring: 267 57% 50%;
+
+    /* Product styling */
+    --product-price: 267 57% 50%;
+    --product-title-font: 'Poppins', system-ui, -apple-system, sans-serif;
+
+    /* Luxury design tokens */
+    --pearl: 220 13% 15%;
+    --pearl-light: 220 13% 18%;
+    --pearl-dark: 220 13% 12%;
+    
+    --platinum: 220 8% 75%;
+    --platinum-light: 220 8% 85%;
+    --platinum-dark: 220 8% 65%;
+    
+    --champagne: 220 13% 20%;
+    --champagne-light: 220 13% 25%;
+    --champagne-dark: 220 13% 15%;
+    
+    --luxury-purple: 267 57% 50%;
+    --luxury-purple-light: 267 57% 65%;
+    --luxury-purple-dark: 267 57% 35%;
+    
+    --luxury-gold: 42 88% 60%;
+    --luxury-gold-light: 42 88% 70%;
+    --luxury-gold-dark: 42 88% 50%;
+    
+    /* Fire theme colors */
+    --fire-orange: 16 100% 60%;
+    --fire-orange-light: 16 100% 70%;
+    --fire-orange-dark: 16 100% 50%;
+    --fire-red: 0 84% 60%;
+    --fire-red-light: 0 84% 70%;
+    --fire-red-dark: 0 84% 50%;
+    
+    /* Sophisticated gradients for dark theme */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--luxury-purple)), hsl(var(--luxury-purple-light)));
+    --gradient-luxury: linear-gradient(135deg, hsl(var(--pearl)) 0%, hsl(var(--champagne-light)) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(var(--pearl-light)) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(var(--pearl)) 0%, hsl(var(--champagne)) 50%, hsl(var(--pearl-light)) 100%);
+    --gradient-fire: linear-gradient(135deg, hsl(var(--fire-orange)) 0%, hsl(var(--fire-red)) 50%, hsl(var(--fire-orange-light)) 100%);
+    --gradient-fire-subtle: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(var(--fire-orange) / 0.1) 50%, hsl(var(--background)) 100%);
+    
+    /* Elegant shadows for dark theme */
+    --shadow-elegant: 0 10px 40px -15px hsl(220 13% 5% / 0.8);
+    --shadow-luxury: 0 20px 60px -20px hsl(267 57% 50% / 0.25);
+    --shadow-subtle: 0 2px 10px -2px hsl(220 13% 5% / 0.4);
+    --shadow-glow: 0 0 30px hsl(var(--luxury-purple) / 0.3);
+    
+    --transition-smooth: all 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+    --transition-bounce: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 1rem;
+
+    --sidebar-background: 220 13% 10%;
+    --sidebar-foreground: 220 8% 85%;
+    --sidebar-primary: 267 57% 50%;
+    --sidebar-primary-foreground: 220 8% 95%;
+    --sidebar-accent: 220 13% 15%;
+    --sidebar-accent-foreground: 220 8% 85%;
+    --sidebar-border: 220 13% 20%;
+    --sidebar-ring: 267 57% 50%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  .font-medium {
+    font-weight: 500;
+  }
+
+  .font-semibold {
+    font-weight: 600;
+  }
+
+
+  .backdrop-luxury {
+    backdrop-filter: blur(20px) saturate(150%);
+    background: hsl(220 13% 12% / 0.9);
+    border: 1px solid hsl(220 13% 22% / 0.5);
+  }
+
+  /* Hide scrollbar for mobile navigation */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Mobile-first responsive text */
+  .responsive-text {
+    font-size: clamp(1rem, 4vw, 1.25rem);
+  }
+
+  .responsive-heading {
+    font-size: clamp(1.5rem, 6vw, 3rem);
+  }
+
+  /* Smooth transitions for all elements */
+  * {
+    transition: var(--transition-smooth);
+  }
+
+  /* Mobile scroll improvements */
+  @media (max-width: 768px) {
+    html {
+      /* Prevent horizontal scroll on mobile */
+      overflow-x: hidden;
+      /* Improve touch scrolling */
+      -webkit-overflow-scrolling: touch;
+    }
+    
+    body {
+      /* Prevent body scroll issues on mobile */
+      position: relative;
+      overflow-x: hidden;
+      /* Better touch handling */
+      touch-action: pan-y;
+    }
+
+    /* Fix admin panel mobile scroll issues */
+    .admin-panel-container {
+      height: 100vh;
+      height: 100dvh; /* Dynamic viewport height for mobile */
+      overflow: hidden;
+    }
+
+    /* Prevent overscroll bounce on mobile */
+    .overscroll-contain {
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    /* Fix dialog scroll issues on mobile */
+    [role="dialog"] {
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
+    }
+  }
+
+  /* Carousel Animation */
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  .animate-scroll {
+    animation: scroll 30s linear infinite;
+  }
+}
